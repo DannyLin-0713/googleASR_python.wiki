@@ -1,6 +1,6 @@
 Welcome to the googleASR_python wiki! <br>
 
-This wiki is about intruction of googleASR python script <br>
+This wiki is about intruction of how to use python-api-request to run googleASR <br>
 
 Pls follow the following link to read <br>
 
