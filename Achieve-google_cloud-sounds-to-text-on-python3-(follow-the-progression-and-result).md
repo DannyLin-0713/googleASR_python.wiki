@@ -1,1 +1,0 @@
-After the user get the mission code in step 1, the result of sounds-to-text can be searched
